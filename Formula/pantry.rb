@@ -1,24 +1,24 @@
 class Pantry < Formula
   desc "Install skills from catalogs you choose into Claude Code and Codex"
   homepage "https://github.com/gxmas/pantry"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/gxmas/pantry/releases/download/v0.4.0/pantry-0.4.0-arm64-macos.tar.gz"
-      sha256 "6a058c906e86771ef210eb0a0029ace1ab35b01ed117a406afb05e433321bf68"
+      url "https://github.com/gxmas/pantry/releases/download/v0.5.0/pantry-0.5.0-arm64-macos.tar.gz"
+      sha256 "5e1aabdb6370efffde2ed5b5a8543e5ba788dc94a98560b03ca8e8ef79888dac"
     end
     on_intel do
-      url "https://github.com/gxmas/pantry/releases/download/v0.4.0/pantry-0.4.0-x86_64-macos.tar.gz"
-      sha256 "4440e31d24c1328f21332052a0d48c01fd40c43fea748f488afc52d0f659c87f"
+      url "https://github.com/gxmas/pantry/releases/download/v0.5.0/pantry-0.5.0-x86_64-macos.tar.gz"
+      sha256 "c5546757d578de9eca78f2079e7e9ad1ff68350e455c242cf49093325008686a"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/gxmas/pantry/releases/download/v0.4.0/pantry-0.4.0-x86_64-linux.tar.gz"
-      sha256 "28a0091f8d8b2b18022b3009f12366a09a60ac3eae368a7358f64e016f9ac5dc"
+      url "https://github.com/gxmas/pantry/releases/download/v0.5.0/pantry-0.5.0-x86_64-linux.tar.gz"
+      sha256 "3593625e35d8a621538156af04a09bcff3d53346e9722951b2b0c5374ff5a4e8"
     end
   end
 
